@@ -1,1 +1,14 @@
-# user_CRUD_API
+# Сервер на Nest.js/TS
+
+Сервер написанный на языке TypeScript фреймворке Nest. Репозиторий создан для ознакомления
+с безовыми концепциями backend разработки
+
+---
+
+## Используемый стек
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nestjs,mysql" />
+</p>
+
+
+---
